@@ -1,0 +1,24 @@
+{
+  "originHash" : "79ee83acc18d11bb6a7c1e6ae049e17125117519dc52addf618ce2b72f8a6dcb",
+  "pins" : [
+    {
+      "identity" : "privy-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/privy-io/privy-ios.git",
+      "state" : {
+        "revision" : "dbb81a5b7dd4a6d8b489fc8307f3c10469ae6451",
+        "version" : "2.10.0"
+      }
+    },
+    {
+      "identity" : "zerodev-omni-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zerodevapp/zerodev-omni-sdk.git",
+      "state" : {
+        "revision" : "3919927af14fcd1e95d68b7141696fc0d3f30b87",
+        "version" : "0.0.1-alpha.2"
+      }
+    }
+  ],
+  "version" : 3
+}
